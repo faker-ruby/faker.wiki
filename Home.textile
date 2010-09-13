@@ -1,1 +1,7 @@
-Welcome to the faker wiki!
+h1. Welcome
+
+Thanks for stopping by. :)
+
+h1. Examples
+
+"Fake it till you make it -- Matthew Hutchinson":http://matthewhutchinson.net/2010/2/7/fake-it-till-you-make-it
