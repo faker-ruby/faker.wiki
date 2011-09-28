@@ -9,4 +9,9 @@ h3. Examples
 h3. More Examples
 
 [[Address]]
+[[Company]]
+[[Internet]]
+[[Lorem]]
+[[Name]]
+[[Phone Number]]
 
