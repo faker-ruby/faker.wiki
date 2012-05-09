@@ -14,4 +14,4 @@ h3. More Examples
 [[Lorem]]
 [[Name]]
 [[Phone Number]]
-PIKACHU
+
