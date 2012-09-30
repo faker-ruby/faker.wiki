@@ -9,6 +9,9 @@
 	Faker::Internet.email
 	 => "haylee_hayes@reynoldssanford.info"
 
+	Faker::Internet.safe_email
+	 => "coleman@example.com"
+
 	Faker::Internet.free_email
 	 => "bryana@gmail.com"
 
