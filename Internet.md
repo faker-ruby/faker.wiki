@@ -32,3 +32,6 @@
 
 	Faker::Internet.ip_v6_address
 	 => "7b0:36fe:b70d:2e97:93f0:b217:cf1:3a3"
+
+	Faker::Internet.url
+	 => "http://denesik.com/stefan_armstrong"
