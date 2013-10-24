@@ -6,6 +6,9 @@
 
 ### Faker::Address
 
+        Faker::Address.country
+        => "United States"
+
 	Faker::Address.city
 	 => "Laishaville"
 
