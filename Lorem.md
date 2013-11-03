@@ -9,6 +9,9 @@
 	Faker::Lorem.words(5)
 	 => ["accusantium", "ipsa", "et", "exercitationem", "suscipit"]
 
+	Faker::Lorem.word
+	 => "neque"
+
 	Faker::Lorem.characters(255)
 	 => "j6jr9i6j8vdqjy36p5uhte3j80ia35icmjzgfjnpftkrer0esna8jwrt1papcxb05qxeqi11j22c59yomrxscvs468jf8nm88m5jasqzoyynccchhh671d862jwa1191jeho2cifgsgjl023g387gyctosyp31vwxw2i7s5ofoiur3ypnjsn4je2qne48srtdmshxbrjlbt7j8iqbo1rvus5s3mr81qpc7jovq0za573wnpjy3ojf9538xnelv6"
 
