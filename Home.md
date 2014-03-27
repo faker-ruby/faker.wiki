@@ -8,10 +8,10 @@ Thanks for stopping by. :)
 
 ### More Examples
 
-*[[Address]]
-*[[Company]]
-*[[Internet]]
-*[[Lorem]]
-*[[Name]]
-*[[Phone Number]]
+* [[Address]]
+* [[Company]]
+* [[Internet]]
+* [[Lorem]]
+* [[Name]]
+* [[Phone Number]]
 
