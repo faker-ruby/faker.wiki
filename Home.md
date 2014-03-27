@@ -1,12 +1,12 @@
-h1. Welcome
+# Welcome
 
 Thanks for stopping by. :)
 
-h3. Examples
+### Examples
 
 "Fake it till you make it, by Matthew Hutchinson":http://matthewhutchinson.net/2010/2/7/fake-it-till-you-make-it, provides a rake task to help you add a bunch of sample data to your Rails app.
 
-h3. More Examples
+### More Examples
 
 [[Address]]
 [[Company]]
