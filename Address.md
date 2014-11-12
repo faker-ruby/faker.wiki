@@ -44,3 +44,6 @@
 
 	Faker::Address.country
 	 => "United States"
+
+        Faker::Address.country_code
+         => "US"
