@@ -42,3 +42,10 @@
 **semantic_version(major: 42)** => "42.5.2"  
 **semantic_version(minor: 100..101)** => "42.100.4"  
 **semantic_version(patch: 5..6)** => "7.2.6"  
+
+***
+
+### Faker::Appliance
+
+**brand** => "Bosch"  
+**equipment** => "Appliance plug"  
