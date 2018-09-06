@@ -23,7 +23,18 @@
 **full_address** => "282 Kevin Brook, Imogeneborough, CA 58517"  
 
 ### Faker::Ancient
+
 **god** => "Zeus"  
 **primordial** => "Gaia"  
 **titan** => "Atlas"  
 **hero** => "Achilles"  
+
+### Faker::App
+
+**name** => "Treeflex"  
+**version** => "1.85"  
+**author** => "Daphne Swift"  
+**semantic_version** => "3.2.5"  
+**semantic_version(major: 42)** => "42.5.2"  
+**semantic_version(minor: 100..101)** => "42.100.4"  
+**semantic_version(patch: 5..6)** => "7.2.6"  
