@@ -22,12 +22,16 @@
 **longitude** => "-156.65548382095133"  
 **full_address** => "282 Kevin Brook, Imogeneborough, CA 58517"  
 
+***
+
 ### Faker::Ancient
 
 **god** => "Zeus"  
 **primordial** => "Gaia"  
 **titan** => "Atlas"  
 **hero** => "Achilles"  
+
+***
 
 ### Faker::App
 
