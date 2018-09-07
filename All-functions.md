@@ -1126,8 +1126,8 @@
 ***
 
 ### Faker::Seinfeld
-**character** => George Costanza
-**quote** => I'm not a lesbian. I hate men, but I'm not a lesbian
+**character** => George Costanza  
+**quote** => I'm not a lesbian. I hate men, but I'm not a lesbian  
 
 ***
 
