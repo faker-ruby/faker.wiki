@@ -231,7 +231,7 @@
 **department(2, true)** => "Books & Tools"  
 **material** => "Steel"  
 **product_name** => "Practical Granite Shirt"  
-**price** => 44.6 
+**price** => 44.6  
 **price(range = 0..10.0, as_string = true)** => "2.18"  
 **promotion_code** => "AmazingDeal829102"  
 **promotion_code(digits = 2)** => "AmazingPrice57"  
