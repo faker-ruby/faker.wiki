@@ -1175,8 +1175,7 @@
 ***
 
 ### Faker::SouthAfrica
-numbers. Delegates as needed to `Faker::IdNumber`, `Faker::PhoneNumber` and
-`Faker::Company`
+
 **id_number** => "6110311856083"  
 **valid_id_number** => "6110311856083"  
 **invalid_id_number** => "7018356904081"  
@@ -1260,10 +1259,10 @@ numbers. Delegates as needed to `Faker::IdNumber`, `Faker::PhoneNumber` and
 **invalid_card** => "4000000000000002"  
 **invalid_card("addressZipFail")** => "4000000000000010"  
 **month** => "10"  
-**year** => "2018" # This will always be a year in the future
+**year** => "2018" # This will always be a year in the future  
 **ccv** => "123"  
 **ccv("amex")** => "1234"  
-**between(3,10)** => 100
+**between(3,10)** => 100  
 **free_email** => "freddy@gmail.com"  
 
 ***
@@ -1287,7 +1286,6 @@ numbers. Delegates as needed to `Faker::IdNumber`, `Faker::PhoneNumber` and
 
 ### Faker::Team
 **creature** => "gooses"  
-# Random Team Name created from random US State (*state) prepended to a random Team Creature
 **name** => "Oregon vixens"  
 **state** => "Oregon"  
 **sport** => "lacrosse"  
@@ -1326,7 +1324,7 @@ numbers. Delegates as needed to `Faker::IdNumber`, `Faker::PhoneNumber` and
 **between(2.days.ago, Date.today, :afternoon)** => "2014-09-18 12:10:34 -0700"  
 **between(2.days.ago, Date.today, :evening)** => "2014-09-19 20:21:03 -0700"  
 **between(2.days.ago, Date.today, :midnight)** => "2014-09-20 00:40:14 -0700"  
-**forward(23, :morning) # => "2014-09-26 06:54:47 -0700"  
+**forward(23, :morning)** => "2014-09-26 06:54:47 -0700"  
 **backward(14, :evening)** => "2014-09-17 19:56:33 -0700"  
 
 ***
@@ -1339,26 +1337,26 @@ numbers. Delegates as needed to `Faker::IdNumber`, `Faker::PhoneNumber` and
 ***
 
 ### Faker::Twitter
-**user** =>  {:id=>8821452687517076614, :name=>"Lincoln Paucek", :screen_name=>"cody"...
-**user(include_status: false) # Just get a user object with no embed status
-**user(include_email: true) # Simulate an authenticated user with the email permission
-**status** => {:id=>8821452687517076614, :text=>"Ea et laboriosam vel non."...
-**status(include_user: false) # Just get a status object with no embed user
-**status(include_photo: true) # Includes entities for an attached image
+**user** => ```{:id=>8821452687517076614, :name=>"Lincoln Paucek", :screen_name=>"cody"...```  
+**user(include_status: false)** => ```# Just get a user object with no embed status```  
+**user(include_email: true)** => ```# Simulate an authenticated user with the email permission```  
+**status** => ```{:id=>8821452687517076614, :text=>"Ea et laboriosam vel non."...```  
+**status(include_user: false)** => ```# Just get a status object with no embed user```  
+**status(include_photo: true)** => ```# Includes entities for an attached image```  
 **screen_name** => "audreanne_hackett"  
 
 ***
 
 ### Faker::Types
-# Random String created from word (*word)
+
 **rb_string** => "foobar"  
 **character** => "n"  
-**rb_integer** => 1
-**rb_hash** => {name: "bob"}
-**complex_rb_hash** => {user: {first: "bob", last: "marley"}}
-**rb_array** => ["a", 1, 2, "bob"]
+**rb_integer** => 1  
+**rb_hash** => {name: "bob"}  
+**complex_rb_hash** => {user: {first: "bob", last: "marley"}}  
+**rb_array** => ["a", 1, 2, "bob"]  
 **random_type** => 1 or "a" or "bob"  
-**random_complex_type** => 1 or "a" or "bob" or {foo: "bar"}
+**random_complex_type** => 1 or "a" or "bob" or {foo: "bar"}  
 
 ***
 
@@ -1396,17 +1394,17 @@ numbers. Delegates as needed to `Faker::IdNumber`, `Faker::PhoneNumber` and
 **fuel_type** => "Diesel"  
 **style** => "ESi"  
 **car_type** => "Sedan"  
-**car_options** => ["DVD System", "MP3 (Single Disc)", "Tow Package", "CD (Multi Disc)", "Cassette Player", "Bucket Seats", "Cassette Player", "Leather Interior", "AM/FM Stereo", "Third Row Seats"]
-**standard_specs** => ["Full-size spare tire w/aluminum alloy wheel", "Back-up camera", "Carpeted cargo area", "Silver accent IP trim finisher -inc: silver shifter finisher", "Back-up camera", "Water-repellent windshield & front door glass", "Floor carpeting"]
-**doors** => 1
-**door_count** => 3
-**engine_size** => 6
-**engine** => 4
-**year** => 2008
-**mileage** => 26961
-**mileage(50_000)** => 81557
-**mileage(50_000, 250_000)** => 117503
-**kilometrage** => 35378
+**car_options** => ["DVD System", "MP3 (Single Disc)", "Tow Package", "CD (Multi Disc)", "Cassette Player", "Bucket Seats", "Cassette Player", "Leather Interior", "AM/FM Stereo", "Third Row Seats"]  
+**standard_specs** => ["Full-size spare tire w/aluminum alloy wheel", "Back-up camera", "Carpeted cargo area", "Silver accent IP trim finisher -inc: silver shifter finisher", "Back-up camera", "Water-repellent windshield & front door glass", "Floor carpeting"]  
+**doors** => 1  
+**door_count** => 3  
+**engine_size** => 6   
+**engine** => 4  
+**year** => 2008  
+**mileage** => 26961  
+**mileage(50_000)** => 81557  
+**mileage(50_000, 250_000)** => 117503  
+**kilometrage** => 35378  
 **license_plate** => "DEP-2483"  
 **license_plate('FL')** => "977 UNU"  
 
@@ -1430,12 +1428,16 @@ numbers. Delegates as needed to `Faker::IdNumber`, `Faker::PhoneNumber` and
 ***
 
 ### Faker::Witcher
-**character # => "Triss Merigold"  
-**witcher # => "Geralt of Rivia"  
-**location # => "Novigrad"  
-**school # => "Wolf"  
-**quote # => "No Lollygagin'!"  
-**monster # => "Katakan"# Faker::WorldCup
+**character** => "Triss Merigold"  
+**witcher** => "Geralt of Rivia"  
+**location** => "Novigrad"  
+**school** => "Wolf"  
+**quote** => "No Lollygagin'!"  
+**monster** => "Katakan"
+
+***
+
+### Faker::WorldCup
 **team** => "South Korea"  
 **stadium** => "Ekaterinburg Arena"  
 **city** => "Saint Petersburg"  
