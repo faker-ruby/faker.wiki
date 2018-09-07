@@ -1,6 +1,3 @@
-
-***
-
 ### Faker::Address
 **city** => "Imogeneborough"  
 **street_name** => "Larkin Fork"  
@@ -368,6 +365,8 @@
 **topping** => "Gummy Bears"  
 **flavor** => "Salted Caramel"  
 
+***
+
 ### Faker::Device
 **build_number** => "5"  
 **manufacturer** => "Apple"  
@@ -388,6 +387,8 @@
 **coat_length** => "short"  
 **size** => "small"  
 
+***
+
 ### Faker::Dota
 **hero** => "Abaddon"  
 **item** => "You have called death upon yourself."  
@@ -395,6 +396,8 @@
 **player** => "Dendi"  
 **quote** => "Easy now, this stuff is explosive!"  
 **quote(hero = 'alchemist')** => "Better living through alchemy!"  
+
+***
 
 ### Faker::DrWho
 **character** => "Captain Jack Harkness"  
@@ -465,6 +468,8 @@
 **league** => "IEM"  
 **event** => "ESL Cologne"  
 **game** => "Dota2"  
+
+***
 
 ### Faker::Ethereum
 **address** => "c38bbc8e93c09f6ed3fe39b5135da91ad1a99d397ef16948606cdcbd14929f9d"  
@@ -1348,7 +1353,6 @@
 ***
 
 ### Faker::Types
-
 **rb_string** => "foobar"  
 **character** => "n"  
 **rb_integer** => 1  
