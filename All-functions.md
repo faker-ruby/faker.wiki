@@ -397,13 +397,13 @@
 **quote(hero = 'alchemist')** => "Better living through alchemy!"  
 
 ### Faker::DrWho
-**character   ** => "Captain Jack Harkness"  
-**the_doctor  ** => "Ninth Doctor"  
-**actor       ** => "Matt Smith"  
+**character** => "Captain Jack Harkness"  
+**the_doctor** => "Ninth Doctor"  
+**actor** => "Matt Smith"  
 **catch_phrase** => "Fantastic!"  
-**quote       ** => "Lots of planets have a north!"  
-**villian     ** => "The Master"  
-**specie      ** => "Dalek"  
+**quote** => "Lots of planets have a north!"  
+**villian** => "The Master"  
+**specie** => "Dalek"  
 
 ***
 
@@ -441,14 +441,14 @@
 ***
 
 ### Faker::ElderScrolls
-**race** => Argonian
-**city** => Solitude
-**creature** => Frost Troll
-**region** => Cyrodiil
-**dragon** => Blood Dragon
-**first_name** => Astrid
-**last_name** => Mallory
-**name** => Babette Brill
+**race** => Argonian  
+**city** => Solitude  
+**creature** => Frost Troll  
+**region** => Cyrodiil  
+**dragon** => Blood Dragon  
+**first_name** => Astrid  
+**last_name** => Mallory  
+**name** => Babette Brill  
 
 ***
 
@@ -476,6 +476,8 @@
 **faction** => "The Institute"  
 **location** => "Capital Wasteland"  
 **quote** => "Democracy is non-negotiable"  
+
+***
 
 ### Faker::FamilyGuy
 **character** => "Peter Griffin"  
@@ -574,17 +576,17 @@
 ***
 
 ### Faker::GreekPhilosophers
-**name** => "Socrates"
-**quote** => "Only the educated are free."
+**name** => "Socrates"  
+**quote** => "Only the educated are free."  
 
 ***
 
 ### Faker::Hacker
 **say_something_smart** => "Try to compress the SQL interface, maybe it will program the back-end hard drive!"  
-**abbreviation ** => "RAM"  
-**adjective  ** => "open-source"  
-**noun  ** => "bandwidth"  
-**verb ** => "bypass"  
+**abbreviation** => "RAM"  
+**adjective** => "open-source"  
+**noun** => "bandwidth"  
+**verb** => "bypass"  
 **ingverb** => "synthesizing"  
 
 ***
@@ -608,26 +610,26 @@
 
 ### Faker::Hipster
 **word** => "irony"  
-**words** => ["pug", "pitchfork", "chia"]
-**words(4)** => ["ugh", "cardigan", "poutine", "stumptown"]
-**words(4, true)** => ["iste", "seitan", "normcore", "provident"]
-**words(4, true, true)** => ["qui", "magni", "craft beer", "est"]
+**words** => ["pug", "pitchfork", "chia"]  
+**words(4)** => ["ugh", "cardigan", "poutine", "stumptown"]  
+**words(4, true)** => ["iste", "seitan", "normcore", "provident"]  
+**words(4, true, true)** => ["qui", "magni", "craft beer", "est"]  
 **sentence** => "Park iphone leggings put a bird on it."  
 **sentence(3)** => "Pour-over swag godard."  
 **sentence(3, true)** => "Beard laboriosam sequi celiac."  
 **sentence(3, false, 4)** => "Bitters retro mustache aesthetic biodiesel 8-bit."  
 **sentence(3, true, 4)** => "Occaecati deleniti messenger bag meh crucifix autem."  
-**sentences** => ["Godard pitchfork vinegar chillwave everyday 90's whatever.", "Pour-over artisan distillery street waistcoat.", "Salvia yr leggings franzen blue bottle."]
-**sentences(1)** => ["Before they sold out pinterest venmo umami try-hard ugh hoodie artisan."]
-**sentences(1, true)** => ["Et sustainable optio aesthetic et."]
+**sentences** => ["Godard pitchfork vinegar chillwave everyday 90's whatever.", "Pour-over artisan distillery street waistcoat.", "Salvia yr leggings franzen blue bottle."]  
+**sentences(1)** => ["Before they sold out pinterest venmo umami try-hard ugh hoodie artisan."]  
+**sentences(1, true)** => ["Et sustainable optio aesthetic et."]  
 **paragraph** => "Migas fingerstache pbr&b tofu. Polaroid distillery typewriter echo tofu actually. Slow-carb fanny pack pickled direct trade scenester mlkshk plaid. Banjo venmo chambray cold-pressed typewriter. Fap skateboard intelligentsia."  
 **paragraph(2)** => "Yolo tilde farm-to-table hashtag. Lomo kitsch disrupt forage +1."  
 **paragraph(2, true)** => "Typewriter iste ut viral kombucha voluptatem. Sint voluptates saepe. Direct trade irony chia excepturi yuccie. Biodiesel esse listicle et quam suscipit."  
 **paragraph(2, false, 4)** => "Selvage vhs chartreuse narwhal vinegar. Authentic vinyl truffaut carry vhs pop-up. Hammock everyday iphone locavore thundercats bitters vegan goth. Fashion axe banh mi shoreditch whatever artisan."  
 **paragraph(2, true, 4)** => "Deep v gluten-free unde waistcoat aperiam migas voluptas dolorum. Aut drinking illo sustainable sapiente. Direct trade fanny pack kale chips ennui semiotics."  
-**paragraphs** => ["Tilde microdosing blog cliche meggings. Intelligentsia five dollar toast forage yuccie. Master kitsch knausgaard. Try-hard everyday trust fund mumblecore.", "Normcore viral pickled. Listicle humblebrag swag tote bag. Taxidermy street hammock neutra butcher cred kale chips. Blog portland humblebrag trust fund irony.", "Single-origin coffee fixie cleanse tofu xoxo. Post-ironic tote bag ramps gluten-free locavore mumblecore hammock. Umami loko twee. Ugh kitsch before they sold out."]
-**paragraphs(1)** => ["Skateboard cronut synth +1 fashion axe. Pop-up polaroid skateboard asymmetrical. Ennui fingerstache shoreditch before they sold out. Tattooed pitchfork ramps. Photo booth yr messenger bag raw denim bespoke locavore lomo synth."]
-**paragraphs(1, true)** => ["Quae direct trade pbr&b quo taxidermy autem loko. Umami quas ratione migas cardigan sriracha minima. Tenetur perspiciatis pickled sed eum doloribus truffaut. Excepturi dreamcatcher meditation."]
+**paragraphs** => ["Tilde microdosing blog cliche meggings. Intelligentsia five dollar toast forage yuccie. Master kitsch knausgaard. Try-hard everyday trust fund mumblecore.", "Normcore viral pickled. Listicle humblebrag swag tote bag. Taxidermy street hammock neutra butcher cred kale chips. Blog portland humblebrag trust fund irony.", "Single-origin coffee fixie cleanse tofu xoxo. Post-ironic tote bag ramps gluten-free locavore mumblecore hammock. Umami loko twee. Ugh kitsch before they sold out."]  
+**paragraphs(1)** => ["Skateboard cronut synth +1 fashion axe. Pop-up polaroid skateboard asymmetrical. Ennui fingerstache shoreditch before they sold out. Tattooed pitchfork ramps. Photo booth yr messenger bag raw denim bespoke locavore lomo synth."]  
+**paragraphs(1, true)** => ["Quae direct trade pbr&b quo taxidermy autem loko. Umami quas ratione migas cardigan sriracha minima. Tenetur perspiciatis pickled sed eum doloribus truffaut. Excepturi dreamcatcher meditation."]  
 **paragraph_by_chars** => "Truffaut stumptown trust fund 8-bit messenger bag portland. Meh kombucha selvage swag biodiesel. Lomo kinfolk jean shorts asymmetrical diy. Wayfarers portland twee stumptown. Wes anderson biodiesel retro 90's pabst. Diy echo 90's mixtape semiotics. Cornho."  
 **paragraph_by_chars(256, false)** => "Hella kogi blog narwhal sartorial selfies mustache schlitz. Bespoke normcore kitsch cred hella fixie. Park aesthetic fixie migas twee. Cliche mustache brunch tumblr fixie godard. Drinking pop-up synth hoodie dreamcatcher typewriter. Kitsch biodiesel green."  
 
@@ -690,8 +692,8 @@
 **username** => "alexie"  
 **username('Nancy')** => "nancy"  
 **username('Nancy Johnson', %w(. _ -))** => "johnson-nancy"  
-**username(5..8)
-**username(8)
+**username(5..8)** => "nancy"  
+**username(8)** =>  "christelle"  
 **password** => "vg5msvy1uerg7"  
 **password(8)** => "yfgjik0hgzdqs0"  
 **password(10, 20)** => "eoc9shwd1hwq4vbgfw"  
@@ -737,12 +739,12 @@
 ***
 
 ### Faker::Kpop
-**i_groups # 1990's og groups =>  "Seo Taiji and Boys"  
-**ii_groups # 2000's groups =>  "Girls' Generation"  
-**iii_groups # 2010's groups =>  "Trouble Maker"  
-**girl_groups # girl groups =>  "2NE1"  
-**boy_bands # boy bands =>  "Exo"  
-**solo # solo artists => "T.O.P"  
+**i_groups # 1990's og groups** =>  "Seo Taiji and Boys"  
+**ii_groups # 2000's groups** =>  "Girls' Generation"  
+**iii_groups # 2010's groups** =>  "Trouble Maker"  
+**girl_groups # girl groups** =>  "2NE1"  
+**boy_bands # boy bands** =>  "Exo"  
+**solo # solo artists** => "T.O.P"  
 
 ***
 
