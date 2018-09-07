@@ -124,7 +124,7 @@
 ***
 
 ### Faker::Boolean
-**boolean** => true
+**boolean** => true  
 **boolean(0.2)** => false
 
 ***
