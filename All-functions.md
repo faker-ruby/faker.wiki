@@ -79,8 +79,8 @@
 ***
 
 ### Faker::Bank
-**account_number** => 6738582379
-**account_number(13)** => 673858237902
+**account_number** => "6738582379"  
+**account_number(13)** => "673858237902"  
 **iban** => "GB76DZJM33188515981979"  
 **iban("be")** => "BE6375388567752043"  
 **name** => "ABN AMRO CORPORATE FINANCE LIMITED"  
@@ -152,7 +152,7 @@
 
 ### Faker::Business
 **credit_card_number** => "1228-1221-1221-1431"  
-**credit_card_expiry_date** => <Date: 2015-11-11 ((2457338j,0s,0n),+0s,2299161j)>
+**credit_card_expiry_date** => "<Date: 2015-11-11 ((2457338j,0s,0n),+0s,2299161j)>"  
 **credit_card_type** => "visa"  
 
 ***
@@ -179,12 +179,12 @@
 
 ### Faker::ChileRut
 **full_rut** => "30686957-4"  
-**rut** => 11235813
-**rut(20_890_156)** => 31853211
-**rut** => 23567131
-**last_rut** => 23567131
+**rut** => "11235813"  
+**rut(20_890_156)** => "31853211"  
+**rut** => "23567131"  
+**last_rut** => "23567131"  
 **dv** => "k"  
-**rut** => 30528772
+**rut** => "30528772"  
 **check_digit** => "5"  
 
 ***
@@ -218,9 +218,9 @@
 ### Faker::Color
 **hex_color** => "#31a785"  
 **color_name** => "yellow"  
-**rgb_color** => [54, 233, 67]
-**hsl_color** => [69.87, 0.66, 0.3]
-**hsla_color** => [154.77, 0.36, 0.9, 0.26170574657729073]
+**rgb_color** => [54, 233, 67]  
+**hsl_color** => [69.87, 0.66, 0.3]  
+**hsla_color** => [154.77, 0.36, 0.9, 0.26170574657729073]  
 
 ***
 
@@ -274,21 +274,21 @@
 ***
 
 ### Faker::Compass
-**direction                ** => "southeast"  
-**cardinal                 ** => "north"  
-**ordinal                  ** => "northwest"  
-**half_wind                ** => "north-northwest"  
-**quarter_wind             ** => "north by west"  
-**abbreviation             ** => "NEbN"  
-**cardinal_abbreviation    ** =>    "N"  
-**ordinal_abbreviation     ** =>   "SW"  
-**half_wind_abbreviation   ** =>  "NNE"  
+**direction** => "southeast"  
+**cardinal** => "north"  
+**ordinal** => "northwest"  
+**half_wind** => "north-northwest"  
+**quarter_wind** => "north by west"  
+**abbreviation** => "NEbN"  
+**cardinal_abbreviation** =>    "N"  
+**ordinal_abbreviation** =>   "SW"  
+**half_wind_abbreviation** =>  "NNE"  
 **quarter_wind_abbreviation** => "SWbS"  
-**azimuth                  ** => "168.75"  
-**cardinal_azimuth         ** =>     "90"  
-**ordinal_azimuth          ** =>    "135"  
-**half_wind_azimuth        ** =>  "292.5"  
-**quarter_wind_azimuth     ** =>  "56.25"  
+**azimuth** => "168.75"  
+**cardinal_azimuth** =>     "90"  
+**ordinal_azimuth** =>    "135"  
+**half_wind_azimuth** =>  "292.5"  
+**quarter_wind_azimuth** =>  "56.25"  
 
 ***
 
@@ -299,16 +299,16 @@
 ***
 
 ### Faker::Cosmere
-**aon                   ** => "Rao"  
-**shard_world           ** => "Yolen"  
-**shard                 ** => "Ambition"  
-**surge                 ** => "Progression"  
-**knight_radiant         ** => "Truthwatcher"  
-**metal                 ** => "Brass"  
-**allomancer            ** => "Coinshot"  
-**feruchemist           ** => "Archivist"  
-**herald                ** => "Ishar"  
-**spren                 ** => "Flamespren"  
+**aon** => "Rao"  
+**shard_world** => "Yolen"  
+**shard** => "Ambition"  
+**surge** => "Progression"  
+**knight_radiant** => "Truthwatcher"  
+**metal** => "Brass"  
+**allomancer** => "Coinshot"  
+**feruchemist** => "Archivist"  
+**herald** => "Ishar"  
+**spren** => "Flamespren"  
 
 ***
 
@@ -338,7 +338,7 @@
 ### Faker::Date
 **between(2.days.ago, Date.today)** => "Wed, 24 Sep 2014"  
 **between_except(1.year.ago, 1.year.from_now, Date.today)** => "Wed, 24 Sep 2014"  
-**forward(23) # => "Fri, 03 Oct 2014"  
+**forward(23)** => "Fri, 03 Oct 2014"  
 **backward(14)** => "Fri, 19 Sep 2014"  
 **birthday(18, 65)** => "Mar, 28 Mar 1986"  
 
@@ -367,7 +367,8 @@
 **variety** => "Cake"  
 **topping** => "Gummy Bears"  
 **flavor** => "Salted Caramel"  
-```# Faker::Device
+
+### Faker::Device
 **build_number** => "5"  
 **manufacturer** => "Apple"  
 **model_name** => "iPhone 4"  
