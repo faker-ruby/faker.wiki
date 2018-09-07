@@ -387,14 +387,16 @@
 **gender** => "female"  
 **coat_length** => "short"  
 **size** => "small"  
-```# Faker::Dota
+
+### Faker::Dota
 **hero** => "Abaddon"  
 **item** => "You have called death upon yourself."  
 **team** => "Evil Geniuses"  
 **player** => "Dendi"  
 **quote** => "Easy now, this stuff is explosive!"  
 **quote(hero = 'alchemist')** => "Better living through alchemy!"  
-```# Faker::DrWho
+
+### Faker::DrWho
 **character   ** => "Captain Jack Harkness"  
 **the_doctor  ** => "Ninth Doctor"  
 **actor       ** => "Matt Smith"  
@@ -463,7 +465,8 @@
 **league** => "IEM"  
 **event** => "ESL Cologne"  
 **game** => "Dota2"  
-```# Faker::Ethereum
+
+### Faker::Ethereum
 **address** => "c38bbc8e93c09f6ed3fe39b5135da91ad1a99d397ef16948606cdcbd14929f9d"  
 
 ***
@@ -473,7 +476,8 @@
 **faction** => "The Institute"  
 **location** => "Capital Wasteland"  
 **quote** => "Democracy is non-negotiable"  
-```# Faker::FamilyGuy
+
+### Faker::FamilyGuy
 **character** => "Peter Griffin"  
 **location** => "James Woods High"  
 **quote** => "It’s Peanut Butter Jelly Time."  
@@ -1086,7 +1090,8 @@ Faker::Omniauth
 **character** => "Rick Sanchez"  
 **location** => "Dimension C-132"  
 **quote** => "Ohh yea, you gotta get schwifty."  
-```# Faker::Robin
+
+### Faker::Robin
 **quote** => "Holy Razors Edge"  
 **quote** => "Holy Alter Ego"  
 **quote** => "Holy Relief"  
@@ -1127,7 +1132,8 @@ Faker::Omniauth
 **motto # => "Our products are products, producing unrivaled results"  
 **url # => "http://www.piedpiper.com"  
 **email** => "richard@piedpiper.test"  
-```# Faker::Simpsons
+
+### Faker::Simpsons
 **character** => "Charles Montgomery Burns"  
 **location ** => "Moe's Tavern"  
 **quote    ** => "It takes two to lie: one to lie and one to listen."  
