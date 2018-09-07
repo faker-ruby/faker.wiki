@@ -865,29 +865,17 @@
 
 ### Faker::Markdown
 
-Faker::Markdown.headers #=> "##### Autem"
-
-Faker::Markdown.emphasis #=> "Incidunt atque quis repellat id impedit.  Quas numquam quod incidunt dicta non. Blanditiis delectus laudantium atque reiciendis qui."
-
-Faker::Markdown.ordered_list #=> "1. Qui reiciendis non consequatur atque.\n2. Quo doloremque veritatis tempora aut.\n3. Aspernatur.\n4. Ea ab.\n5. Qui.\n6. Sit pariatur nemo eveniet.\n7. Molestiae aut.\n8. Nihil molestias iure placeat.\n9. Dolore autem quisquam."
-
-Faker::Markdown.unordered_list #=> "* Voluptatum aliquid tempora molestiae facilis non sed.\n* Nostrum omnis iste impedit voluptatum dolor.\n* Esse quidem et facere."
-
-Faker::Markdown.inline_code #=> "Aut eos quis suscipit. `Dignissimos voluptatem expedita qui.` Quo doloremque veritatis tempora aut."
-
-Faker::Markdown.block_code #=> "```ruby\nEos quasi qui.\n```"
-
-Faker::Markdown.table #=> "ad | similique | voluptatem\n---- | ---- | ----\ncorrupti | est | rerum\nmolestiae | quidem | et"
-
-# Random - randomly chooses an above method
-Faker::Markdown.random #=> returns output from a single method outlined above
-
-# Sandwich - creates a simulated blog-esque text-heavy block in markdown
-Faker::Markdown.sandwich #=> returns newline separated content of 1 header, 1 default lorem paragraph, and 1 random markdown element
-
-Faker::Markdown.sandwich(5) #=> returns newline separated content of 1 header, 1 5-sentence lorem paragraph, and 1 random markdown element
-
-Faker::Markdown.sandwich(6, 3) #=> returns newline separated content of 1 header, and then 3 sections consisting of, here, 1 6-sentence lorem paragraph and 1 random markdown element. The random markdown element is chosen at random in each iteration of the paragraph-markdown pairing.
+**headers** => "```##### Autem```"  
+**emphasis** => "Incidunt atque quis repellat id impedit.  Quas numquam quod incidunt dicta non. Blanditiis delectus laudantium atque reiciendis qui."  
+**ordered_list** => "1. Qui reiciendis non consequatur atque.\n2. Quo doloremque veritatis tempora aut.\n3. Aspernatur.\n4. Ea ab.\n5. Qui.\n6. Sit pariatur nemo eveniet.\n7. Molestiae aut.\n8. Nihil molestias iure placeat.\n9. Dolore autem quisquam."  
+**unordered_list** => "* Voluptatum aliquid tempora molestiae facilis non sed.\n* Nostrum omnis iste impedit voluptatum dolor.\n* Esse quidem et facere."  
+**inline_code** => "Aut eos quis suscipit. `Dignissimos voluptatem expedita qui.` Quo doloremque veritatis tempora aut."  
+**block_code** => "```ruby\nEos quasi qui.\n```"
+**table** => "ad | similique | voluptatem\n---- | ---- | ----\ncorrupti | est | rerum\nmolestiae | quidem | et"  
+**random** => returns output from a single method outlined above  
+**sandwich** => returns newline separated content of 1 header, 1 default lorem paragraph, and 1 random markdown element  
+**sandwich(5)** => returns newline separated content of 1 header, 1 5-sentence lorem paragraph, and 1 random markdown element  
+**sandwich(6, 3)** => returns newline separated content of 1 header, and then 3 sections consisting of, here, 1 6-sentence lorem paragraph and 1 random markdown element. The random markdown element is chosen at random in each iteration of the paragraph-markdown pairing.  
 
 ***
 
@@ -927,7 +915,7 @@ Faker::Markdown.sandwich(6, 3) #=> returns newline separated content of 1 header
 
 ### Faker::MostInterestingManInTheWorld
 **quote** => "He can speak Russian… in French"  
- *quote** => "Bumble bee tuna"  
+**quote** => "Bumble bee tuna"  
 
 ***
 
@@ -951,17 +939,17 @@ Faker::Markdown.sandwich(6, 3) #=> returns newline separated content of 1 header
 ***
 
 ### Faker::Name
-**name            ** => "Tyshawn Johns Sr."  
+**name** => "Tyshawn Johns Sr."  
 **name_with_middle** => "Aditya Elton Douglas"  
-**first_name      ** => "Kaci"  
-**middle_name     ** => "Abraham"  
-**male_first_name  ** => "Edward"  
+**first_name** => "Kaci"  
+**middle_name** => "Abraham"  
+**male_first_name** => "Edward"  
 **female_first_name** => "Natasha"  
-**last_name       ** => "Ernser"  
-**prefix          ** => "Mr."  
-**suffix          ** => "IV"  
-**initials        ** => "NJM"  
-**initials(2)     ** => "NM"  
+**last_name** => "Ernser"  
+**prefix** => "Mr."  
+**suffix** => "IV"  
+**initials** => "NJM"  
+**initials(2)** => "NM"  
 
 ***
 
@@ -998,17 +986,20 @@ Faker::Markdown.sandwich(6, 3) #=> returns newline separated content of 1 header
 **decimal(2, 3)** => "18.843"  
 **normal(50, 3.5)** => 47.14669604069156
 **hexadecimal(3)** => "e74"  
-**between(1, 10)** => 7
-**positive** => 235.59238499107653
-**negative** => -4480.042585669558
+**between(1, 10)** => 7  
+**positive** => 235.59238499107653  
+**negative** => -4480.042585669558  
 **non_zero_digit** => "8"  
 **digit** => "1"  
-Faker::Omniauth
-**google** =>
-**facebook** =>
-**twitter** =>
-**linkedin** =>
-**github** =>
+
+***
+
+### Faker::Omniauth
+**google** => [Show details...](https://github.com/stympy/faker/blob/master/doc/omniauth.md)  
+**facebook** =>  [Show details...](https://github.com/stympy/faker/blob/master/doc/omniauth.md)  
+**twitter** =>  [Show details...](https://github.com/stympy/faker/blob/master/doc/omniauth.md)  
+**linkedin** => [Show details...](https://github.com/stympy/faker/blob/master/doc/omniauth.md)  
+**github** => [Show details...](https://github.com/stympy/faker/blob/master/doc/omniauth.md)  
 
 ***
 
@@ -1038,8 +1029,8 @@ Faker::Omniauth
 ### Faker::PhoneNumber
 **phone_number** => "397.693.1309"  
 **cell_phone** => "(186)285-7925"  
-**locale = 'en-US'
-**locale = 'en-CA'
+**locale** = 'en-US'  
+**locale** = 'en-CA'  
 **area_code** => "201"  
 **exchange_code** => "208"  
 **subscriber_number** => "3873"  
@@ -1091,10 +1082,10 @@ Faker::Omniauth
 ***
 
 ### Faker::Restaurant
-**name         ** => "Curry King"  
-**type         ** => "Comfort Food"  
-**description  ** => "We are committed to using the finest ingredients in our recipes. No food leaves our kitchen that we ourselves would not eat."  
-**review       ** => "Brand new. Great design. Odd to hear pop music in a Mexican establishment. Music is a bit loud. It should be background."  
+**name** => "Curry King"  
+**type** => "Comfort Food"  
+**description** => "We are committed to using the finest ingredients in our recipes. No food leaves our kitchen that we ourselves would not eat."  
+**review** => "Brand new. Great design. Odd to hear pop music in a Mexican establishment. Music is a bit loud. It should be background."  
 
 ***
 
@@ -1136,19 +1127,21 @@ Faker::Omniauth
 ***
 
 ### Faker::SiliconValley
-**character # => "Jian Yang"  
-**company # => "Bachmanity"  
-**quote # => "I don't want to live in a world where someone else is making the world a better place better than we are."  
-**app # => "Nip Alert"  
-**invention # => "Tres Comas Tequila"  
-**motto # => "Our products are products, producing unrivaled results"  
-**url # => "http://www.piedpiper.com"  
+**character** => "Jian Yang"  
+**company** => "Bachmanity"  
+**quote** => "I don't want to live in a world where someone else is making the world a better place better than we are."  
+**app** => "Nip Alert"  
+**invention** => "Tres Comas Tequila"  
+**motto** => "Our products are products, producing unrivaled results"  
+**url** => "http://www.piedpiper.com"  
 **email** => "richard@piedpiper.test"  
+
+***
 
 ### Faker::Simpsons
 **character** => "Charles Montgomery Burns"  
-**location ** => "Moe's Tavern"  
-**quote    ** => "It takes two to lie: one to lie and one to listen."  
+**location** => "Moe's Tavern"  
+**quote** => "It takes two to lie: one to lie and one to listen."  
 
 ***
 
