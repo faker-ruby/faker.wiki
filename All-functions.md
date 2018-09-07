@@ -322,9 +322,9 @@
 ### Faker::CryptoCoin
 **coin_name** => "Bitcoin"  
 **acronym** => "BTC"  
-**url_logo** => "https://i.imgur.com/EFz61Ei.png" 
+**url_logo** => "https://i.imgur.com/EFz61Ei.png"  
 **coin_array** => ["Dash", "DASH", "https://i.imgur.com/2uX91cb.png"]  
-**coin_hash {:name=>"Ethereum", :acronym=>"ETH", :url_logo=>"https://i.imgur.com/uOPFCXj.png"} 
+**coin_hash** => {:name=>"Ethereum", :acronym=>"ETH", :url_logo=>"https://i.imgur.com/uOPFCXj.png"} 
 
 ***
 
