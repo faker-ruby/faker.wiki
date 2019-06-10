@@ -24,10 +24,10 @@
 ***
 
 ### Faker::Alphanumeric
-**alpha** => "zlvubkrwgadks9dlf12pd3ldnco"
-**alpha(10)** => "zlvubkrwga"
-**alphanumeric** => "3yfq2phxtbdi93kd9a2n1k"
-**alphanumeric(10)** => 3yfq2phxtb
+**alpha** => "zlvubkrwgadks9dlf12pd3ldnco"  
+**alpha(10)** => "zlvubkrwga"  
+**alphanumeric** => "3yfq2phxtbdi93kd9a2n1k"  
+**alphanumeric(10)** => "3yfq2phxtb" 
 
 ***
 
