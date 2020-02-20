@@ -1,0 +1,1 @@
+* [fake_api](https://github.com/igorkasyanchuk/fake_api) - if you are developing an API, and you need to generate realistic-like data quickly. It's using Faker to return a random set of data.
