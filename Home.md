@@ -13,5 +13,5 @@ Thanks for stopping by. :)
 * [[Internet]]
 * [[Lorem]]
 * [[Name]]
-* [[Phone Number]]
+* [[PhoneNumber]]
 
