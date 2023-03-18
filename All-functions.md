@@ -991,16 +991,16 @@
 ***
 
 ### Faker::Number
-**number(10)** => "1968353479"  
-**leading_zero_number(10)** => "0669336915"  
-**decimal_part(2)** => "09"  
-**decimal(2)** => "11.88"  
-**decimal(2, 3)** => "18.843"  
-**normal(50, 3.5)** => 47.14669604069156  
-**hexadecimal(3)** => "e74"  
-**between(1, 10)** => 7  
+**number(digits: 10)** => "1968353479"  
+**leading_zero_number(digits: 10)** => "0669336915"  
+**decimal_part(digits: 2)** => "09"  
+**decimal(l_digits: 2)** => "11.88"  
+**decimal(l_digits: 5, r_digits: 2)** => "18.843"  
+**normal(mean: 50, standard_deviation: 3.5)** => 47.14669604069156  
+**hexadecimal(digits: 3)** => "e74"  
+**between(from: 1, to: 10)** => 7  
 **positive** => 235.59238499107653  
-**negative** => -4480.042585669558  
+**negative** => -4480.042585669558
 **non_zero_digit** => "8"  
 **digit** => "1"  
 
