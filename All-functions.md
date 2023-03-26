@@ -995,7 +995,7 @@
 **leading_zero_number(digits: 10)** => "0669336915"  
 **decimal_part(digits: 2)** => "09"  
 **decimal(l_digits: 2)** => "11.88"  
-**decimal(l_digits: 5, r_digits: 2)** => "18.843"  
+**decimal(l_digits: 5, r_digits: 2)** => "20149.64"  
 **normal(mean: 50, standard_deviation: 3.5)** => 47.14669604069156  
 **hexadecimal(digits: 3)** => "e74"  
 **between(from: 1, to: 10)** => 7  
