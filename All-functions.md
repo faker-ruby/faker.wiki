@@ -886,8 +886,8 @@
 **table** => "ad | similique | voluptatem\n---- | ---- | ----\ncorrupti | est | rerum\nmolestiae | quidem | et"  
 **random** => returns output from a single method outlined above  
 **sandwich** => returns newline separated content of 1 header, 1 default lorem paragraph, and 1 random markdown element  
-**sandwich(5)** => returns newline separated content of 1 header, 1 5-sentence lorem paragraph, and 1 random markdown element  
-**sandwich(6, 3)** => returns newline separated content of 1 header, and then 3 sections consisting of, here, 1 6-sentence lorem paragraph and 1 random markdown element. The random markdown element is chosen at random in each iteration of the paragraph-markdown pairing.  
+**sandwich(sentences: 5)** => returns newline separated content of 1 header, 1 5-sentence lorem paragraph, and 1 random markdown element  
+**sandwich(sentences: 6, repeat: 3)** => returns newline separated content of 1 header, and then 3 sections consisting of, here, 1 6-sentence lorem paragraph and 1 random markdown element. The random markdown element is chosen at random in each iteration of the paragraph-markdown pairing.
 
 ***
 
